@@ -216,7 +216,7 @@ Example response from the API reference, abridged — real values depend on the 
 | `owner` | object |  |
 | `owner.name` | string |  |
 | `owner.type` | string |  |
-| `owner.siren` | object |  |
+| `owner.siren` | null |  |
 | `owner.user_id` | string |  |
 | `price` | integer[] |  |
 | `images` | object |  |
