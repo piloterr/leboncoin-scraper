@@ -485,9 +485,9 @@ Use Piloterr from your own language with a typed client:
 - [AutoScout24 Scraper API](https://github.com/piloterr/autoscout24-scraper)
 - [Autotrader Scraper API](https://github.com/piloterr/autotrader-scraper)
 - [Copart Scraper API](https://github.com/piloterr/copart-scraper)
-- [Kijiji Scraper API](https://github.com/piloterr/kijiji-scraper)
-- [Mascus Scraper API](https://github.com/piloterr/mascus-scraper)
-- [mobile.de Scraper API](https://github.com/piloterr/mobile-de-scraper)
+- [Craigslist Scraper API](https://github.com/piloterr/craigslist-scraper)
+- [DoneDeal Scraper API](https://github.com/piloterr/donedeal-scraper)
+- [From Japan Scraper API](https://github.com/piloterr/fromjapan-scraper)
 - [All Piloterr scrapers on GitHub](https://github.com/piloterr)
 
 ## Support
