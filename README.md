@@ -15,8 +15,8 @@ Use it for listing monitoring, price benchmarks, stock sourcing or market analyt
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Leboncoin Ad API](#leboncoin-ad-api) | `/v2/leboncoin/ad` | 1 | Extract full details from a Leboncoin ad including price, location, attributes, seller info, and images. Returns structured JSON by default, or raw HTML on demand. |
-| [Leboncoin Search API](#leboncoin-search-api) | `/v2/leboncoin/search` | 1 | Scrape Leboncoin search results or category pages by URL, returning paginated listings with price, location, and attributes. Returns structured JSON. return_page_source is deprecated and returns 400. |
+| [Leboncoin Ad API](#leboncoin-ad-api) | `/v2/leboncoin/ad` | 100 | Extract full details from a Leboncoin ad including price, location, attributes, seller info, and images. Returns structured JSON by default, or raw HTML on demand. |
+| [Leboncoin Search API](#leboncoin-search-api) | `/v2/leboncoin/search` | 100 | Scrape Leboncoin search results or category pages by URL, returning paginated listings with price, location, and attributes. Returns structured JSON. return_page_source is deprecated and returns 400. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Extract full details from a Leboncoin ad including price, location, attributes, seller info, and images. Returns structured JSON by default, or raw HTML on demand.
 
-`GET | POST https://api.piloterr.com/v2/leboncoin/ad` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/leboncoin/ad` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -241,7 +241,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Scrape Leboncoin search results or category pages by URL, returning paginated listings with price, location, and attributes. Returns structured JSON. return_page_source is deprecated and returns 400.
 
-`GET | POST https://api.piloterr.com/v2/leboncoin/search` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/leboncoin/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -450,7 +450,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/leboncoin/ad` **1**, `/v2/leboncoin/search` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/leboncoin/ad` **100**, `/v2/leboncoin/search` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Leboncoin API return?
 
