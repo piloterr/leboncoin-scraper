@@ -8,15 +8,15 @@
 
 The **Piloterr Leboncoin Scraper API** lets you extract public data from Leboncoin as **clean, structured JSON** — no proxies, headless browsers or HTML parsing to maintain. Endpoints available in production:
 
-- **Leboncoin Ad API** — Extract full details from a Leboncoin ad including price, location, attributes, seller info, and images.
-- **Leboncoin Search API** — Scrape Leboncoin search results or category pages by URL, returning paginated listings with price, location, and attributes.
+- **Leboncoin Ad API** — Leboncoin ad API: get a full ad by numeric ID or URL, with price, location, attributes, seller info and images, or the raw HTML on request.
+- **Leboncoin Search API** — Search Leboncoin by search or category URL and get paginated listings with price, location and attributes.
 
 Use it for listing monitoring, price benchmarks, stock sourcing or market analytics on second-hand and vehicle marketplaces.
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Leboncoin Ad API](#leboncoin-ad-api) | `/v2/leboncoin/ad` | 100 | Extract full details from a Leboncoin ad including price, location, attributes, seller info, and images. Returns structured JSON by default, or raw HTML on demand. |
-| [Leboncoin Search API](#leboncoin-search-api) | `/v2/leboncoin/search` | 100 | Scrape Leboncoin search results or category pages by URL, returning paginated listings with price, location, and attributes. Returns structured JSON. return_page_source is deprecated and returns 400. |
+| [Leboncoin Ad API](#leboncoin-ad-api) | `/v2/leboncoin/ad` | 100 | Leboncoin ad API |
+| [Leboncoin Search API](#leboncoin-search-api) | `/v2/leboncoin/search` | 100 | Search Leboncoin by search or category URL and get paginated listings with price, location and attributes. |
 
 ## Table of contents
 
@@ -47,7 +47,7 @@ pip install requests        # Python
 
 ## Leboncoin Ad API
 
-Extract full details from a Leboncoin ad including price, location, attributes, seller info, and images. Returns structured JSON by default, or raw HTML on demand.
+Leboncoin ad API: get a full ad by numeric ID or URL, with price, location, attributes, seller info and images, or the raw HTML on request.
 
 `GET | POST https://api.piloterr.com/v2/leboncoin/ad` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -239,7 +239,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 ## Leboncoin Search API
 
-Scrape Leboncoin search results or category pages by URL, returning paginated listings with price, location, and attributes. Returns structured JSON. return_page_source is deprecated and returns 400.
+Search Leboncoin by search or category URL and get paginated listings with price, location and attributes.
 
 `GET | POST https://api.piloterr.com/v2/leboncoin/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -482,12 +482,12 @@ Use Piloterr from your own language with a typed client:
 
 ## Related scrapers
 
+- [Autoplius Scraper API](https://github.com/piloterr/autoplius-scraper)
 - [AutoScout24 Scraper API](https://github.com/piloterr/autoscout24-scraper)
+- [Autotalli Scraper API](https://github.com/piloterr/autotalli-scraper)
 - [Autotrader Scraper API](https://github.com/piloterr/autotrader-scraper)
-- [Bland Scraper API](https://github.com/piloterr/bland-scraper)
-- [Blocket Scraper API](https://github.com/piloterr/blocket-scraper)
-- [Copart Scraper API](https://github.com/piloterr/copart-scraper)
-- [Craigslist Scraper API](https://github.com/piloterr/craigslist-scraper)
+- [Autovit Scraper API](https://github.com/piloterr/autovit-scraper)
+- [Bazoš Scraper API](https://github.com/piloterr/bazos-scraper)
 - [All Piloterr scrapers on GitHub](https://github.com/piloterr)
 
 ## Support
